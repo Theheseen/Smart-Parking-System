@@ -1,0 +1,28 @@
+
+PROJECT TITLE:
+Smart Parking Slot Allocation and Billing System
+
+1. PROBLEM STATEMENT
+
+In crowded areas, finding an available parking space is difficult. Manual parking management can cause delays, confusion, improper slot allocation and difficulty in calculating parking charges.
+
+The Smart Parking Slot Allocation and Billing System is developed using Python to manage parking slots efficiently. It automatically allocates available slots to vehicles and maintains a waiting queue when all slots are occupied.
+
+The system also records vehicle entry and exit times, calculates parking charges and generates bills. Users can search for vehicle details and check parking slot availability.
+
+2. OBJECTIVES
+
+- To allocate parking slots automatically.
+- To maintain a waiting queue for vehicles.
+- To search vehicle details quickly.
+- To record vehicle entry and exit times.
+- To calculate parking fees automatically.
+- To reduce manual work and save time.
+
+3. REAL-WORLD APPLICATIONS
+
+- Shopping malls
+- Hospitals
+- Educational institutions
+- Railway stations
+- Airports and commercial parking areas

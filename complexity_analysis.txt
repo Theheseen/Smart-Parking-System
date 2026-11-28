@@ -1,0 +1,52 @@
+
+PROJECT TITLE:
+Smart Parking Slot Allocation and Billing System
+
+TIME COMPLEXITY AND SPACE COMPLEXITY ANALYSIS
+
+1. TIME COMPLEXITY
+
+Time complexity describes how the execution time of an operation increases with the input size.
+
+2. SPACE COMPLEXITY
+
+Space complexity describes how much memory is required by an operation.
+
+3. COMPLEXITY TABLE
+
+Operation              Time Complexity       Space Complexity
+
+Park Vehicle           O(S)                  O(1)
+
+Display Parking Slots  O(S)                  O(1)
+
+Display Waiting Queue  O(Q)                  O(1)
+
+Remove Vehicle         O(Q)                  O(1)
+
+Search Vehicle         O(1) average          O(1)
+
+4. EXPLANATION
+
+1. Park Vehicle:
+The system checks parking slots one by one to find an available slot. Therefore, the time complexity is O(S).
+
+2. Display Parking Slots:
+The system visits every parking slot to display its status. Therefore, the time complexity is O(S).
+
+3. Display Waiting Queue:
+The system displays all vehicles in the waiting queue. Therefore, the time complexity is O(Q).
+
+4. Remove Vehicle:
+The system searches for the vehicle and removes it. If a waiting vehicle is removed or promoted, the Python list may require shifting elements. Therefore, the worst-case time complexity is O(Q).
+
+5. Search Vehicle:
+The system uses a Python dictionary to find vehicle details. The average time complexity is O(1).
+
+5. OVERALL SPACE COMPLEXITY
+
+The system stores parking slots, waiting vehicles and vehicle records. Therefore, the overall space complexity is O(S + V), where S is the number of parking slots and V is the number of vehicles.
+
+CONCLUSION
+
+The system uses arrays, queues and hashing to manage parking operations efficiently. Hashing provides fast average-case vehicle searching, while the queue follows the First In First Out (FIFO) principle.

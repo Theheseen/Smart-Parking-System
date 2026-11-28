@@ -1,0 +1,112 @@
+# SMART PARKING SLOT ALLOCATION AND BILLING SYSTEM
+
+## 1. INTRODUCTION
+
+Parking management is a common problem in crowded places such as shopping malls, hospitals, colleges and commercial areas. Manual parking management can cause delays, confusion and difficulty in tracking vehicles.
+
+The Smart Parking Slot Allocation and Billing System is a Python-based application designed to manage parking slots efficiently. It allocates available slots, maintains a waiting queue, records vehicle entry and exit times, calculates parking charges and allows users to search for vehicle details.
+
+## 2. PROBLEM STATEMENT
+
+In traditional parking systems, finding available parking spaces and managing vehicles manually can be time-consuming. There may also be difficulties in maintaining vehicle records, managing waiting vehicles and calculating parking fees.
+
+This project provides an automated solution using Python and data structures to simplify parking management.
+
+## 3. OBJECTIVES
+
+- To allocate parking slots automatically.
+- To manage vehicles waiting for parking.
+- To display available and occupied slots.
+- To search vehicle information efficiently.
+- To record vehicle entry and exit times.
+- To calculate parking charges automatically.
+- To reduce manual work and save time.
+
+## 4. DATA STRUCTURES USED
+
+### A. Array (Python List)
+
+A Python list is used to store parking slot information. It helps identify available and occupied slots.
+
+### B. Queue
+
+A queue is used to manage vehicles waiting when all parking slots are occupied. It follows the First In First Out (FIFO) principle.
+
+### C. Hashing (Python Dictionary)
+
+A dictionary stores vehicle details such as vehicle number, parking status, slot number and entry time. It provides fast average-case searching.
+
+## 5. SYSTEM REQUIREMENTS
+
+**Hardware Requirements**
+- Computer or laptop
+- Minimum 4 GB RAM
+
+**Software Requirements**
+- Operating System: Windows
+- Programming Language: Python
+- IDE: Visual Studio Code
+
+## 6. SYSTEM MODULES
+
+1. **Park Vehicle:** Accepts a vehicle number and allocates an available parking slot. If all slots are occupied, the vehicle is added to the waiting queue.
+
+2. **Display Parking Slots:** Displays the status of all parking slots.
+
+3. **Display Waiting Queue:** Displays vehicles waiting for parking.
+
+4. **Remove Vehicle and Generate Bill:** Records the exit time, calculates the parking duration and generates the parking bill.
+
+5. **Search Vehicle:** Searches vehicle details using the dictionary.
+
+## 7. BILLING SYSTEM
+
+The system calculates parking charges based on the parking duration.
+
+- First hour: Rs. 30
+- Each additional started hour: Rs. 20
+- Any extra minutes beyond a complete hour are counted as another hour.
+
+## 8. TESTING AND RESULTS
+
+The system was tested using different test cases.
+
+| Test Case | Result |
+|---|---|
+| Park a vehicle | Successful slot allocation |
+| Display parking slots | Correct slot status displayed |
+| Enter duplicate vehicle | Duplicate entry rejected |
+| Fill all parking slots | All five slots occupied |
+| Add another vehicle | Vehicle added to waiting queue |
+| Remove parked vehicle | Bill generated successfully |
+| Automatic allocation | First waiting vehicle receives the free slot |
+
+All the above test cases were successfully executed.
+
+## 9. COMPLEXITY ANALYSIS
+
+Let S represent the number of parking slots and Q represent the number of vehicles in the waiting queue.
+
+| Operation | Time Complexity |
+|---|---|
+| Park Vehicle | O(S) |
+| Display Parking Slots | O(S) |
+| Display Waiting Queue | O(Q) |
+| Remove Vehicle | O(Q) worst case |
+| Search Vehicle | O(1) average for dictionary lookup; O(Q) for finding waiting position |
+
+Overall space complexity: O(S + V), where V represents the number of vehicle records.
+
+## 10. CONCLUSION
+
+The Smart Parking Slot Allocation and Billing System successfully manages parking operations using Python data structures. It uses lists, queues and dictionaries for slot allocation, waiting queue management and vehicle searching.
+
+The system also records entry and exit times and generates parking bills automatically. It reduces manual effort and provides an organized approach to parking management.
+
+## 11. FUTURE ENHANCEMENTS
+
+- Develop a graphical user interface.
+- Add a database to store vehicle records permanently.
+- Integrate online payment facilities.
+- Add real-time parking slot monitoring.
+- Generate and save digital receipts.

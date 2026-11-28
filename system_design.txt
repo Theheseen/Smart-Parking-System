@@ -1,0 +1,52 @@
+
+PROJECT TITLE:
+Smart Parking Slot Allocation and Billing System
+
+1. SYSTEM DESIGN
+
+The system is developed using Python. It uses three main data structures: arrays, queues and hashing.
+
+2. DATA STRUCTURES USED
+
+A. ARRAY (PYTHON LIST)
+A list is used to store parking slot information. It helps identify available and occupied parking slots.
+
+B. QUEUE
+A queue is used to manage vehicles waiting when all parking slots are occupied. The first vehicle entering the queue gets the next available slot.
+
+C. HASHING (PYTHON DICTIONARY)
+A dictionary stores vehicle details such as vehicle number, parking status, slot number and entry time. It helps search vehicle information efficiently.
+
+3. MAIN MODULES
+
+1. Park Vehicle:
+Accepts a vehicle number and allocates an available parking slot.
+
+2. Display Parking Slots:
+Displays all parking slots and their current status.
+
+3. Display Waiting Queue:
+Displays vehicles waiting for parking.
+
+4. Remove Vehicle and Generate Bill:
+Records exit time, calculates parking duration and generates the parking bill.
+
+5. Search Vehicle:
+Searches vehicle details using the dictionary.
+
+4. BILLING SYSTEM
+
+First hour charge: Rs. 30
+Each additional started hour: Rs. 20
+
+Any extra minutes beyond a complete hour are counted as another hour.
+
+5. SOFTWARE REQUIREMENTS
+
+Programming Language: Python
+IDE: Visual Studio Code
+Operating System: Windows
+
+6. CONCLUSION
+
+The Smart Parking Slot Allocation and Billing System helps manage parking spaces efficiently. It reduces manual work through automatic slot allocation, waiting queue management, vehicle searching and billing.
